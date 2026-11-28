@@ -20,40 +20,10 @@
 
 ## 🌍 My Projects
 
-### 🛞 Free Air Pumps
-Find free air near you: 28,600+ gas stations with an air pump on one map, including which chains offer free air and the state free-air laws across the US.
-
-🔗 https://freeairpumps.com/
-
-### 🚴 Bike Pump
-Free public bike pumps near you: 37,000+ bicycle air stations worldwide on an interactive map.
-
-🔗 https://www.bike-pump.com/en
-
-### ⚡ Bike Charging
-E-bike charging stations worldwide, with socket type, fees where known and directions to the nearest charger.
-
-🔗 https://www.bike-charging.com/en
-
-### 🚗 Fahrplatz
-All 85 driver training grounds (Verkehrsübungsplätze) in Germany with prices, opening hours and minimum age. Find the nearest one to practice driving without a license.
-
-🔗 https://fahrplatz.de/
-
-### 🛣️ RestStop Map
-Every US rest area on one free map, with direction, exit, hours, restrooms and truck parking.
-
-🔗 https://reststopmap.com/
-
-### 🐕 Dogparkly
-Public dog parks in all 50 states and DC. Filter for off-leash, fenced and small-dog parks; every listing names its sources.
-
-🔗 https://dogparkly.com/
-
-### 🏋️ Calisthenics Hub
-A global platform for calisthenics athletes to discover outdoor training spots, explore bodyweight exercises and create personalized training plans.
-
-🔗 https://www.calisthenics-hub.com/
+- [App Design Skill](https://github.com/TypischSinan/app-design-skill) — Design mobile interfaces with Codex, Claude Code or Cursor.
+- [Free Air Pumps](https://freeairpumps.com/) — Find US gas stations with free air for your tires.
+- [Bike Pump](https://www.bike-pump.com/en) — Locate public bicycle pumps worldwide.
+- [Bike Charging](https://www.bike-charging.com/en) — Find nearby e-bike chargers and check socket types.
 
 ---
 
