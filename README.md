@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sinan</h1>
-<h3 align="center">💻 Developer from Frankfurt · I build map-based web apps that help people find things nearby</h3>
+<h3 align="center">💻 IT Consultant from Frankfurt · I build map-based web apps that help people find things nearby</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sinan-cekic-9b5152268/" target="_blank">
@@ -10,10 +10,11 @@
 ---
 
 ## 🚀 About Me
+- 💼 IT Consultant in Frankfurt
 - 👨‍💻 Developer focused on SEO-driven, data-heavy web apps
 - 🗺️ Building a portfolio of "near me" map platforms covering 65,000+ air pumps alone
 - 📍 Based in Frankfurt am Main, Germany
-- 🎓 Aspiring to complete a Master's degree at Goethe University Frankfurt
+- 🎓 Computer Science graduate of Goethe University Frankfurt
 - 🤝 Open for collaboration and exciting projects
 
 ---
